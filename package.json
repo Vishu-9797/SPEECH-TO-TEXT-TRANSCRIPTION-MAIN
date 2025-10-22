@@ -1,0 +1,14 @@
+{
+  "name": "speech-to-text-root",
+  "private": true,
+  "workspaces": [
+    "Speech-to-text-transcription-main"
+  ],
+  "scripts": {
+    "dev": "npm --prefix Speech-to-text-transcription-main run dev",
+    "build": "npm --prefix Speech-to-text-transcription-main run build",
+    "build:dev": "npm --prefix Speech-to-text-transcription-main run build:dev",
+    "lint": "npm --prefix Speech-to-text-transcription-main run lint",
+    "preview": "npm --prefix Speech-to-text-transcription-main run preview"
+  }
+}
